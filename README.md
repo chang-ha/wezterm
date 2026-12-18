@@ -1,3 +1,5 @@
+> **This branch (`kitty-placeholders-windows`)**: WezTerm with kitty Unicode placeholders ([wezterm#7924](https://github.com/wezterm/wezterm/pull/7924)) and a retransmit fix, plus Windows build and install scripts. See [windows/README.md](windows/README.md). Everything below is upstream WezTerm's README.
+
 # Wez's Terminal
 
 <img height="128" alt="WezTerm Icon" src="https://raw.githubusercontent.com/wezterm/wezterm/main/assets/icon/wezterm-icon.svg" align="left"> *A GPU-accelerated cross-platform terminal emulator and multiplexer written by <a href="https://github.com/wez">@wez</a> and implemented in <a href="https://www.rust-lang.org/">Rust</a>*
